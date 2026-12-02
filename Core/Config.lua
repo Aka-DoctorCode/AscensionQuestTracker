@@ -242,8 +242,9 @@ function config:init()
             height = 500
         })
 
-        if lib.Integration and lib.Integration.registerBlizzardPanel then
-            lib.Integration:registerBlizzardPanel(
+        local suitUI = LibStub and LibStub:GetLibrary("AscensionSuit-UI", true)
+        if suitUI and suitUI.Integration and suitUI.Integration.registerBlizzardPanel then
+            suitUI.Integration:registerBlizzardPanel(
                 "AscensionQuestTracker",
                 "Ascension Tracker",
                 function() self.frame:Show() end

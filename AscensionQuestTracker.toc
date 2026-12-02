@@ -1,13 +1,13 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Ascension Quest Tracker
 ## Notes: Enhanced Questing Experience
 ## Author: Aka-DoctorCode
 ## Category: Interface
 ## Version: @project-version@
 ## SavedVariables: AscensionQuestTrackerDB
-## RequiredDeps: AscensionSuit
+## RequiredDeps: AscensionFactory
 ## OptionalDeps: Ace3, LibSharedMedia-3.0
-## IconTexture: Interface\AddOns\AscensionQuestTracker\Media\AkaDoctorCode.png
+## IconTexture: Interface\AddOns\AscensionQuestTracker\Media\AkaDoctorCode.jpeg
 ## X-Curse-Project-ID: 1419831
 ## X-Wago-ID: qGYZXzNg
 
